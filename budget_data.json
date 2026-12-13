@@ -1,0 +1,30 @@
+{
+    "salary": 11000.0,
+    "expenses": [
+        {
+            "description": "Food and Groceries",
+            "amount": 3000.0,
+            "category": "Groceries"
+        },
+        {
+            "description": "Travel, Entertainment",
+            "amount": 500.0,
+            "category": "Entertainment"
+        },
+        {
+            "description": "Electricity, Internet, Gas, Water bill",
+            "amount": 1000.0,
+            "category": "Utilities"
+        },
+        {
+            "description": "Pocket money and other minor stuff",
+            "amount": 300.0,
+            "category": "Pocket Money"
+        },
+        {
+            "description": "Coffee",
+            "category": "Food",
+            "amount": 4.5
+        }
+    ]
+}
